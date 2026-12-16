@@ -14,7 +14,7 @@
 
 .header,
 .content {
-  inline-size: min(100%, 700px);
+  inline-size: var(--content-width);
   margin-inline: auto;
 }
 
