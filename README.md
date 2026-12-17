@@ -5,3 +5,5 @@
 Для просмотра откройте `index.html` в браузере.
 
 Репозиторий — https://github.com/capybaracplusplus/zakrivayuschiy-teg-ad
+
+Сайт — https://capybaracplusplus.github.io/zakrivayuschiy-teg-ad/
